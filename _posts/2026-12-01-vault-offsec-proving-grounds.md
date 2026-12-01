@@ -222,7 +222,7 @@ whoami /priv
 
 ![privs](assets/img/Access/access_privs.png)
 
-There is the SeManageVolume privilege. which should allow me to write malicious .dll files anywhere, restart a service which runs as nt authority/systsem. A good resource for this can be found [here](https://github.com/xct/SeManageVolumeAbuse).
+There is the SeManageVolume privilege. which should allow me to write malicious .dll files anywhere, restart a service which runs as nt authority/network service. A good resource for this can be found [here](https://github.com/xct/SeManageVolumeAbuse).
 
 I download it and get it on the machine via a webserver.
 
