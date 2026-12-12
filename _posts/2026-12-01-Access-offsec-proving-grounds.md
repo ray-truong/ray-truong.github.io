@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Vault Offsec Proving Grounds
+title: Access Offsec Proving Grounds
 by: Raymond Truong
 date: 2026-12-01 10:58 +1100
 description: A walkthrough of Offsec Proving grounds machine Access
